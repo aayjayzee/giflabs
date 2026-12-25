@@ -4,8 +4,8 @@
 
 A free, bilingual-friendly Persian-first web studio for creating and editing GIFs with rich Persian and English text, wrapped in a modern RTL AMOLED interface.
 
-**نسخه آنلاین روی GitHub Pages:** https://aayjayzee.github.io/  
-**Live on GitHub Pages:** https://aayjayzee.github.io/
+**نسخه آنلاین روی GitHub Pages:** https://aayjayzee.github.io/giflabs/  
+**Live on GitHub Pages:** https://aayjayzee.github.io/giflabs/
 
 ---
 
@@ -90,7 +90,7 @@ npm start
 http://localhost:4173
 ```
 
-> برای استفاده از نسخه `https://aayjayzee.github.io/` همراه با دانلود کامل شبکه‌های اجتماعی، کافی است سرور محلی را با دستور بالا روشن کنید و در بخش «اتصال سرور کمکی» صفحه `github.io` آدرس `http://localhost:4173` را وارد نمایید.
+> برای استفاده از نسخه `https://aayjayzee.github.io/giflabs/` همراه با دانلود کامل شبکه‌های اجتماعی، کافی است سرور محلی را با دستور بالا روشن کنید و در بخش «اتصال سرور کمکی» صفحه `github.io` آدرس `http://localhost:4173` را وارد نمایید.
 
 ### ساخت و انتشار نسخه GitHub Pages
 
@@ -112,13 +112,13 @@ npm run deploy:pages  # ارسال خروجی به شاخه gh-pages
 2. **100% client-side mode (GitHub Pages):** All editing and encoding run locally in the browser—GIF encoding via `gifenc` and video capture via `MediaRecorder`—with no backend required.
 
 ### Live Demo and Static Hosting Notes
-Live site: **https://aayjayzee.github.io/**
+Live site: **https://aayjayzee.github.io/giflabs/**
 
 GitHub Pages only serves static files and cannot execute `yt-dlp` or native `FFmpeg` binaries. Browser CORS rules also block reading HTML post pages from sites like X. On the hosted `github.io` build:
 
 - Editing, Persian/English text layers, crop, filters, censors, frame-level tools, local history, clipboard copy, and native file sharing all run **entirely in the browser**.
 - Direct CORS-enabled GIF/MP4 URLs and public Reddit JSON endpoints (where permitted by Reddit/browser CORS) can be imported directly.
-- To use **full social link extraction** while browsing `https://aayjayzee.github.io/`, run the included Node server locally (`npm start`) and enter `http://localhost:4173` under the optional "Custom backend server" section in the page. The server includes permissive API CORS headers for this exact setup.
+- To use **full social link extraction** while browsing `https://aayjayzee.github.io/giflabs/`, run the included Node server locally (`npm start`) and enter `http://localhost:4173` under the optional "Custom backend server" section in the page. The server includes permissive API CORS headers for this exact setup.
 
 ### Feature Highlights
 
