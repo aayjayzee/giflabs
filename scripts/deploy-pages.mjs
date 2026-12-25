@@ -10,7 +10,7 @@ const WT = path.join(ROOT, '.pages-worktree');
 const git = (args, cwd = ROOT) => execFileSync('git', args, { cwd, stdio: 'pipe', encoding: 'utf8' }).trim();
 
 try { git(['worktree', 'remove', '--force', '.pages-worktree']); } catch {}
-fs.rmSync(WT, { recursive: true, force: true });
+try { git(['worktree', 'prune']); } catch {}
 
 let branchExists = true;
 try { git(['ls-remote', '--exit-code', 'origin', 'refs/heads/gh-pages']); }
@@ -21,12 +21,9 @@ if (branchExists) {
   git(['worktree', 'add', '.pages-worktree', 'origin/gh-pages']);
   git(['checkout', '-B', 'gh-pages', 'origin/gh-pages'], WT);
 } else {
-  git(['worktree', 'add', '--orphan', 'gh-pages', '.pages-worktree']);
+  git(['worktree', 'add', '--orphan', '-b', 'gh-pages', '.pages-worktree']);
 }
 
-for (const name of fs.readdirSync(WT)) {
-  if (name !== '.git') fs.rmSync(path.join(WT, name), { recursive: true, force: true });
-}
 for (const name of fs.readdirSync(DOCS)) {
   fs.cpSync(path.join(DOCS, name), path.join(WT, name), { recursive: true });
 }
@@ -37,5 +34,5 @@ if (status) {
   git(['-c', 'user.name=GitHub Pages Deploy', '-c', 'user.email=pages@localhost', 'commit', '-m', 'Deploy GifLab static site to GitHub Pages'], WT);
 }
 git(['push', 'origin', 'HEAD:gh-pages'], WT);
-git(['worktree', 'remove', '--force', '.pages-worktree']);
+try { git(['worktree', 'remove', '--force', '.pages-worktree']); } catch {}
 console.log('Pushed static site to origin/gh-pages');
