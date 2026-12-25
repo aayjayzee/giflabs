@@ -1,0 +1,37 @@
+{
+  "name": "giflab-persian",
+  "version": "1.0.0",
+  "description": "Persian-first AMOLED GIF studio with social download, rich text editor, ultra compression, and GitHub Pages support / استودیوی فارسی ساخت و ویرایش گیف",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "esbuild src/client.js --bundle --minify --outfile=public/app.js --format=iife --target=es2020",
+    "dev": "npm run build && node server.js",
+    "build:pages": "node scripts/build-pages.mjs",
+    "deploy:pages": "node scripts/build-pages.mjs && node scripts/deploy-pages.mjs"
+  },
+  "keywords": [
+    "gif",
+    "persian",
+    "farsi",
+    "gif-editor",
+    "ffmpeg",
+    "gifsicle",
+    "yt-dlp",
+    "github-pages"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "gifenc": "^1.0.3",
+    "gifsicle": "^7.0.1",
+    "gifuct-js": "^2.1.2",
+    "jszip": "^3.10.2",
+    "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}

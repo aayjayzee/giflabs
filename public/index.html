@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>گیف‌لَب — استودیوی فارسی ویرایش و ساخت GIF</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+    <symbol id="i-crop" viewBox="0 0 24 24"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">GIF</div>
+      <div>
+        <div class="brand-name">گیف‌لَب</div>
+        <div class="brand-sub">استودیوی فارسی گیف و متن</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="undoBtn" title="واگرد (Ctrl+Z)" disabled aria-label="واگرد"><svg><use href="#i-undo"/></svg></button>
+      <button class="icon-btn" id="redoBtn" title="تکرار (Ctrl+Y)" disabled aria-label="تکرار"><svg><use href="#i-redo"/></svg></button>
+      <button class="ghost-btn" id="historyNavBtn"><svg><use href="#i-film"/></svg><span>ساخته‌های اخیر</span><span class="count-badge" id="historyCountBadge" hidden>۰</span></button>
+      <button class="ghost-btn" id="guideBtn"><svg><use href="#i-help"/></svg><span>راهنما</span></button>
+      <button class="ghost-btn" id="newMediaBtn"><svg><use href="#i-plus"/></svg><span>رسانه جدید</span></button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="guide-panel" id="guidePanel" hidden>
+      <div class="guide-grid">
+        <article>
+          <h3><svg><use href="#i-link"/></svg> دانلود از شبکه‌های اجتماعی</h3>
+          <p>لینک پست عمومی X (توییتر)، ردیت، اینستاگرام، تیک‌تاک، یوتیوب شورتس، Giphy، Tenor یا لینک مستقیم <code>.gif</code> و <code>.mp4</code> را وارد کنید. اگر رسانه ویدئو باشد، در مرحله بعد فریم‌های آن به گیف تبدیل می‌شود.</p>
+          <p class="muted">اگر پست خصوصی یا نیازمند ورود است و دانلود خطا داد، فایل را با ذخیره یا ضبط صفحه از دستگاه خود آپلود کنید. بیشترین سرعت با لینک مستقیم فایل است.</p>
+        </article>
+        <article>
+          <h3><svg><use href="#i-type"/></svg> متن فارسی و ویرایش فریم</h3>
+          <p>روی «افزودن متن» بزنید یا روی بوم دابل‌کلیک کنید. متن را مستقیم روی تصویر بکشید؛ مربع گوشه پایین کادر، اندازه قلم را تغییر می‌دهد. با «فقط فریم فعلی» متن یا سانسور را به یک فریم خاص محدود کنید.</p>
+          <p class="muted">در تب «فریم‌ها» می‌توانید فریم حذف/تکرار کنید، ترتیب را معکوس کنید یا با قلم روی تک‌فریم نقاشی کنید.</p>
+        </article>
+        <article>
+          <h3><svg><use href="#i-share"/></svg> اشتراک در پیام‌رسان‌ها</h3>
+          <p>خروجی پیش‌فرض GIF89a استاندارد با تکرار بی‌نهایت ساخته می‌شود و در تلگرام، واتساپ، ديسکورد و مرورگرها پخش می‌شود. دکمه «اشتراک‌گذاری» منوی اشتراک سیستم‌عامل را باز می‌کند.</p>
+          <p class="muted">برای وضعیت واتساپ یا استوری اینستاگرام، خروجی MP4 معمولاً بهتر و سبک‌تر است. فشرده‌سازی هوشمند اندازه فایل را به سقف دلخواه می‌رساند.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="import-card" id="importSection">
+      <div class="import-intro">
+        <div class="eyebrow"><span class="live-dot"></span> استودیوی محلی و سریع — پردازش متن و فریم‌ها در مرورگر شما</div>
+        <h1>گیف را از هرجا بیاورید، متن فارسی بگذارید و بسازید.</h1>
+        <p>لینک پست شبکه اجتماعی را بدهید یا فایل خودتان را رها کنید؛ بقیه مراحل همین‌جا و در یک صفحه انجام می‌شود.</p>
+      </div>
+
+      <div class="import-box">
+        <div class="segmented source-tabs" role="tablist">
+          <button class="seg-btn active" data-source-tab="link" role="tab" aria-selected="true"><svg><use href="#i-link"/></svg> لینک شبکه اجتماعی</button>
+          <button class="seg-btn" data-source-tab="file" role="tab" aria-selected="false"><svg><use href="#i-upload"/></svg> آپلود گیف یا ویدئو</button>
+        </div>
+
+        <div id="linkPanel">
+          <div class="static-mode-note" id="staticModeBox" hidden>
+            <p><strong>نسخه اجراشونده روی GitHub Pages</strong> — ویرایش، متن و ساخت خروجی در مرورگر شما انجام می‌شود. لینک‌های مستقیم رسانه و آپلود فایل مستقیم کار می‌کنند؛ استخراج پیج‌های X/اینستاگرام به سرور کمکی نیاز دارد.</p>
+            <details class="backend-config">
+              <summary>اتصال سرور کمکی برای دانلود کامل شبکه‌های اجتماعی (اختیاری)</summary>
+              <div class="url-row backend-url-row">
+                <input type="url" id="customBackendUrl" dir="ltr" placeholder="http://localhost:4173">
+                <button class="secondary-btn small-btn" id="saveBackendUrlBtn" type="button">ذخیره آدرس سرور</button>
+              </div>
+              <p class="micro-hint">اگر نسخه سرور این پروژه روی سیستم شما با npm start روشن باشد، وارد کردن http://localhost:4173 دانلود کامل X و ردیت را به همین صفحه متصل می‌کند.</p>
+            </details>
+          </div>
+          <div class="url-row">
+            <input type="url" id="socialUrl" dir="ltr" placeholder="https://x.com/... یا https://www.reddit.com/r/.../comments/..." autocomplete="off" spellcheck="false">
+            <button class="ghost-btn paste-btn" id="pasteBtn">چسباندن</button>
+            <button class="primary-btn fetch-btn" id="fetchBtn"><svg><use href="#i-download"/></svg> دریافت</button>
+          </div>
+          <div class="platform-tags" aria-label="پلتفرم‌های پشتیبانی‌شده">
+            <span>X / Twitter</span><span>Reddit</span><span>Instagram</span><span>TikTok</span><span>YouTube Shorts</span><span>Giphy</span><span>Tenor</span><span>Imgur</span><span>لینک مستقیم GIF / MP4</span>
+          </div>
+          <p class="micro-hint">نکته: پست‌های عمومی بدون نیاز به رمز عبور دریافت می‌شوند. ویدئوهای X و ردیت پس از دریافت به فریم‌های قابل ویرایش گیف تبدیل می‌شوند.</p>
+        </div>
+
+        <div id="filePanel" hidden>
+          <div class="dropzone" id="dropZone" tabindex="0" role="button" aria-label="انتخاب یا رها کردن فایل">
+            <div class="drop-icon"><svg><use href="#i-upload"/></svg></div>
+            <div class="drop-title">فایل GIF یا ویدئو را اینجا رها کنید</div>
+            <div class="drop-sub">یا کلیک کنید برای انتخاب — GIF، MP4، WebM، MOV</div>
+            <button class="primary-btn" id="chooseFileBtn" type="button">انتخاب فایل</button>
+            <input type="file" id="fileInput" accept="image/gif,video/*,.gif,.mp4,.webm,.mov,.mkv,.avi" hidden>
+          </div>
+        </div>
+
+        <div class="inline-status" id="urlStatus" hidden>
+          <div class="status-row">
+            <span class="spinner" id="urlSpinner"></span>
+            <strong id="urlStatusText">در حال دریافت...</strong>
+            <button class="text-btn" id="cancelImportBtn" type="button">لغو</button>
+          </div>
+          <div class="progress-track"><div class="progress-fill indeterminate" id="importProgressBar"></div></div>
+          <div class="status-detail" id="urlStatusDetail"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace" id="workspace" hidden>
+      <div class="media-bar">
+        <div class="media-info">
+          <span class="badge badge-accent">ویرایش فعال</span>
+          <strong id="sourceName" dir="auto">—</strong>
+          <span class="muted" id="sourceMeta">—</span>
+          <a id="sourceLink" href="#" target="_blank" rel="noopener" hidden>مشاهده پست اصلی</a>
+        </div>
+        <div class="media-tip" id="editHint"><svg><use href="#i-type"/></svg> متن را روی تصویر بکشید یا دابل‌کلیک کنید تا متن تازه اضافه شود.</div>
+      </div>
+
+      <div class="studio-grid">
+        <aside class="panel tools-panel" aria-label="ابزارهای ویرایش">
+          <div class="tool-tabs segmented">
+            <button class="seg-btn active" data-tool-tab="text"><svg><use href="#i-type"/></svg> متن</button>
+            <button class="seg-btn" data-tool-tab="image"><svg><use href="#i-sliders"/></svg> تصویر</button>
+            <button class="seg-btn" data-tool-tab="frames"><svg><use href="#i-film"/></svg> فریم‌ها</button>
+          </div>
+
+          <div class="tool-panel-body" id="panel-text">
+            <div class="section-head">
+              <h2>متن روی گیف</h2>
+              <button class="primary-btn small-btn" id="addTextBtn"><svg><use href="#i-plus"/></svg> افزودن</button>
+            </div>
+
+            <label class="field-label">استایل‌های آماده</label>
+            <div class="preset-chips">
+              <button class="chip" data-style-preset="meme">مِم سفید/حاشیه</button>
+              <button class="chip" data-style-preset="subtitle">زیرنویس سینمایی</button>
+              <button class="chip" data-style-preset="neon">نئون بنفش</button>
+              <button class="chip" data-style-preset="headline">تیتر لاله‌زار</button>
+            </div>
+
+            <div class="layer-box">
+              <div class="field-label">لایه‌های متن</div>
+              <div id="textLayerList" class="layer-list"></div>
+            </div>
+
+            <div id="textInspector" class="inspector" hidden>
+              <textarea id="textContent" class="text-input" rows="2" placeholder="متن خود را بنویسید..."></textarea>
+
+              <div class="field-row between">
+                <span class="field-label">جهت متن</span>
+                <div class="mini-seg" id="dirSeg">
+                  <button data-dir="rtl">راست‌به‌چپ</button>
+                  <button data-dir="ltr">چپ‌به‌راست</button>
+                  <button data-dir="auto">خودکار</button>
+                </div>
+              </div>
+
+              <label class="field-label" for="fontFamily">فونت فارسی و انگلیسی</label>
+              <div class="font-row">
+                <select id="fontFamily" class="select-input"></select>
+                <button class="icon-btn" id="uploadFontBtn" title="آپلود فونت دلخواه (TTF / OTF / WOFF2)"><svg><use href="#i-upload"/></svg></button>
+                <input type="file" id="fontUploadInput" accept=".ttf,.otf,.woff,.woff2" hidden>
+              </div>
+              <div class="font-preview" id="fontPreview">سلام دنیا! Sample 123</div>
+
+              <div class="field-row between compact-row">
+                <label class="field-label" for="fontSize">اندازه قلم</label>
+                <span class="value-badge" id="fontSizeVal">64</span>
+              </div>
+              <input type="range" id="fontSize" min="12" max="320" value="64">
+
+              <div class="field-row font-tools-row">
+                <button class="toggle-btn" id="boldBtn" title="ضخیم"><strong>B</strong></button>
+                <button class="toggle-btn" id="italicBtn" title="کج"><em>I</em></button>
+                <div class="mini-seg grow" id="alignSeg">
+                  <button data-align="right">راست</button>
+                  <button data-align="center">وسط</button>
+                  <button data-align="left">چپ</button>
+                </div>
+              </div>
+
+              <div class="color-grid">
+                <label class="color-field"><span>رنگ متن</span><input type="color" id="textColor" value="#ffffff"></label>
+                <label class="color-field"><span>رنگ حاشیه</span><input type="color" id="strokeColor" value="#000000"></label>
+              </div>
+              <div class="color-swatches" id="quickColors">
+                <button style="--c:#ffffff" data-color="#ffffff" aria-label="سفید"></button>
+                <button style="--c:#ffe600" data-color="#ffe600" aria-label="زرد"></button>
+                <button style="--c:#ff3b6b" data-color="#ff3b6b" aria-label="صورتی"></button>
+                <button style="--c:#39f5d2" data-color="#39f5d2" aria-label="فیروزه‌ای"></button>
+                <button style="--c:#a78bfa" data-color="#a78bfa" aria-label="بنفش"></button>
+                <button style="--c:#000000" data-color="#000000" aria-label="سیاه"></button>
+              </div>
+
+              <div class="toggle-line">
+                <label><input type="checkbox" id="strokeToggle" checked> حاشیه دور متن</label>
+                <input type="range" id="strokeWidth" min="1" max="28" value="8" title="ضخامت حاشیه">
+              </div>
+
+              <div class="position-row">
+                <span class="field-label">جای قرارگیری</span>
+                <div class="mini-seg">
+                  <button data-pos="top">بالا</button>
+                  <button data-pos="center">وسط</button>
+                  <button data-pos="bottom">پایین</button>
+                </div>
+              </div>
+
+              <details class="advanced-details">
+                <summary>استایل پیشرفته متن</summary>
+                <div class="details-body">
+                  <div class="toggle-line">
+                    <label><input type="checkbox" id="bgToggle"> پس‌زمینه کادردار</label>
+                    <input type="color" id="bgColor" value="#000000">
+                  </div>
+                  <div class="slider-field"><span>شفافیت پس‌زمینه</span><output id="bgOpacityVal">70%</output></div>
+                  <input type="range" id="bgOpacity" min="10" max="100" value="70">
+                  <div class="toggle-line">
+                    <label><input type="checkbox" id="shadowToggle" checked> سایه نرم</label>
+                    <label><input type="checkbox" id="bgRounded" checked> گوشه گرد</label>
+                  </div>
+                  <div class="slider-field"><span>فاصله خطوط</span><output id="lineHeightVal">1.2</output></div>
+                  <input type="range" id="lineHeight" min="0.8" max="2.2" step="0.05" value="1.2">
+                  <div class="slider-field"><span>فاصله حروف</span><output id="letterSpacingVal">0</output></div>
+                  <input type="range" id="letterSpacing" min="-4" max="16" step="0.5" value="0">
+                  <div class="slider-field"><span>چرخش</span><output id="textRotationVal">0°</output></div>
+                  <input type="range" id="textRotation" min="-45" max="45" value="0">
+                  <div class="slider-field"><span>شفافیت متن</span><output id="textOpacityVal">100%</output></div>
+                  <input type="range" id="textOpacity" min="10" max="100" value="100">
+                </div>
+              </details>
+
+              <div class="timing-box">
+                <div class="field-label">زمان نمایش روی فریم‌ها</div>
+                <div class="range-inputs">
+                  <label>از فریم <input type="number" id="textStartFrame" min="1" value="1"></label>
+                  <label>تا فریم <input type="number" id="textEndFrame" min="1" value="1"></label>
+                </div>
+                <div class="two-btns">
+                  <button class="secondary-btn small-btn" id="textOnlyCurrentBtn">فقط فریم فعلی</button>
+                  <button class="secondary-btn small-btn" id="textAllFramesBtn">همه فریم‌ها</button>
+                </div>
+              </div>
+
+              <div class="two-btns">
+                <button class="secondary-btn small-btn" id="duplicateTextBtn"><svg><use href="#i-copy"/></svg> تکثیر لایه</button>
+                <button class="danger-btn small-btn" id="deleteTextBtn"><svg><use href="#i-trash"/></svg> حذف لایه</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-panel-body" id="panel-image" hidden>
+            <div class="section-head"><h2>فیلتر و رنگ</h2><button class="text-btn" id="resetFiltersBtn">بازنشانی</button></div>
+            <div class="filter-grid">
+              <button class="filter-card active" data-filter="none"><span class="filter-swatch" style="--f:none"></span>اصلی</button>
+              <button class="filter-card" data-filter="vivid"><span class="filter-swatch" style="--f:saturate(1.5) contrast(1.15)"></span>پُررنگ</button>
+              <button class="filter-card" data-filter="bw"><span class="filter-swatch" style="--f:grayscale(1) contrast(1.15)"></span>سیاه‌سفید</button>
+              <button class="filter-card" data-filter="vintage"><span class="filter-swatch" style="--f:sepia(.5) contrast(1.05)"></span>وینتیج</button>
+              <button class="filter-card" data-filter="cool"><span class="filter-swatch" style="--f:hue-rotate(-18deg) saturate(1.2)"></span>سرد</button>
+              <button class="filter-card" data-filter="warm"><span class="filter-swatch" style="--f:sepia(.25) saturate(1.2)"></span>گرم</button>
+              <button class="filter-card" data-filter="noir"><span class="filter-swatch" style="--f:grayscale(1) contrast(1.5) brightness(.9)"></span>نوآر</button>
+              <button class="filter-card" data-filter="cyber"><span class="filter-swatch" style="--f:hue-rotate(32deg) saturate(1.6) contrast(1.2)"></span>سایبری</button>
+            </div>
+
+            <div class="slider-field"><span>روشنایی</span><output id="brightnessVal">100%</output></div>
+            <input type="range" id="brightness" min="40" max="180" value="100">
+            <div class="slider-field"><span>کنتراست</span><output id="contrastVal">100%</output></div>
+            <input type="range" id="contrast" min="40" max="200" value="100">
+            <div class="slider-field"><span>اشباع رنگ</span><output id="saturateVal">100%</output></div>
+            <input type="range" id="saturate" min="0" max="250" value="100">
+            <div class="slider-field"><span>چرخش طیف رنگ</span><output id="hueVal">0°</output></div>
+            <input type="range" id="hue" min="-180" max="180" value="0">
+            <div class="slider-field"><span>محو کلی (Blur)</span><output id="blurVal">0</output></div>
+            <input type="range" id="blur" min="0" max="12" step="0.5" value="0">
+
+            <div class="divider"></div>
+            <div class="section-head"><h2>برش و جهت تصویر</h2></div>
+            <div class="two-btns">
+              <button class="secondary-btn small-btn" id="startCropBtn"><svg><use href="#i-crop"/></svg> برش روی تصویر</button>
+              <button class="secondary-btn small-btn" id="resetCropBtn">حذف برش فعلی</button>
+            </div>
+            <div class="field-label spacer-top">نسبت کادر برش</div>
+            <div class="preset-chips">
+              <button class="chip active" data-crop-ratio="free">آزاد</button>
+              <button class="chip" data-crop-ratio="1:1">۱:۱</button>
+              <button class="chip" data-crop-ratio="4:5">۴:۵</button>
+              <button class="chip" data-crop-ratio="16:9">۱۶:۹</button>
+              <button class="chip" data-crop-ratio="9:16">۹:۱۶</button>
+            </div>
+            <div class="two-btns spacer-top">
+              <button class="secondary-btn small-btn" id="rotateBtn">چرخش ۹۰°</button>
+              <button class="secondary-btn small-btn" id="flipHBtn">آینه افقی</button>
+            </div>
+
+            <div class="divider"></div>
+            <div class="section-head">
+              <h2>سانسور و پنهان‌سازی</h2>
+              <button class="primary-btn small-btn" id="addCensorBtn"><svg><use href="#i-plus"/></svg> ناحیه جدید</button>
+            </div>
+            <p class="micro-hint">کادر سانسور را روی تصویر بکشید یا با دستگیره گوشه تغییر اندازه دهید. در حالت سانسور روی ناحیه کلیک کنید تا انتخاب شود.</p>
+            <div class="mini-seg full-seg" id="censorModeSeg">
+              <button data-censor-mode="blur" class="active">محو نرم</button>
+              <button data-censor-mode="pixelate">موزاییکی</button>
+              <button data-censor-mode="black">کادر مشکی</button>
+            </div>
+            <div class="slider-field"><span>شدت پنهان‌سازی</span><output id="censorStrengthVal">۱۶</output></div>
+            <input type="range" id="censorStrength" min="3" max="48" value="16">
+            <div class="range-inputs">
+              <label>از فریم <input type="number" id="censorStartFrame" min="1" value="1"></label>
+              <label>تا فریم <input type="number" id="censorEndFrame" min="1" value="1"></label>
+            </div>
+            <div class="two-btns spacer-top">
+              <button class="secondary-btn small-btn" id="censorAllFramesBtn">همه فریم‌ها</button>
+              <button class="danger-btn small-btn" id="deleteCensorBtn">حذف ناحیه</button>
+            </div>
+          </div>
+
+          <div class="tool-panel-body" id="panel-frames" hidden>
+            <div class="section-head"><h2>ویرایش فریم‌به‌فریم</h2><span class="value-badge" id="framePanelIndex">فریم ۱</span></div>
+            <div class="field-row between">
+              <label class="field-label" for="fpsInput">نرخ فریم (FPS)</label>
+              <input type="number" id="fpsInput" class="num-input" min="1" max="50" value="15">
+            </div>
+            <div class="preset-chips speed-chips">
+              <button class="chip" data-speed="0.5">آهسته ۰.۵×</button>
+              <button class="chip active" data-speed="1">عادی ۱×</button>
+              <button class="chip" data-speed="1.5">تند ۱.۵×</button>
+              <button class="chip" data-speed="2">خیلی تند ۲×</button>
+            </div>
+
+            <div class="three-btns spacer-top">
+              <button class="secondary-btn small-btn" id="dupFrameBtn">تکرار فریم</button>
+              <button class="secondary-btn small-btn" id="moveFrameBtn">انتقال به جلو</button>
+              <button class="danger-btn small-btn" id="delFrameBtn">حذف فریم</button>
+            </div>
+            <div class="two-btns spacer-top">
+              <button class="secondary-btn small-btn" id="reverseFramesBtn">معکوس‌سازی کل گیف</button>
+              <button class="secondary-btn small-btn" id="boomerangBtn">رفت‌وبرگشت (Boomerang)</button>
+            </div>
+
+            <div class="divider"></div>
+            <div class="section-head"><h2>حذف بازه زمانی</h2></div>
+            <div class="range-inputs">
+              <label>شروع (فریم) <input type="number" id="trimStart" min="1" value="1"></label>
+              <label>پایان (فریم) <input type="number" id="trimEnd" min="1" value="1"></label>
+            </div>
+            <button class="secondary-btn small-btn full-btn spacer-top" id="applyTrimBtn">اعمال محدوده و حذف باقی فریم‌ها</button>
+
+            <div class="divider"></div>
+            <div class="section-head">
+              <h2>نقاشی روی همین فریم</h2>
+              <button class="toggle-btn" id="brushToggleBtn" aria-pressed="false"><svg><use href="#i-pen"/></svg></button>
+            </div>
+            <p class="micro-hint">با روشن‌کردن قلم، روی تصویر بکشید. ترسیم فقط روی فریم فعلی ذخیره می‌شود.</p>
+            <div class="brush-controls">
+              <input type="color" id="brushColor" value="#ff3b6b" title="رنگ قلم">
+              <input type="range" id="brushSize" min="2" max="60" value="14">
+              <span class="value-badge" id="brushSizeVal">14</span>
+            </div>
+            <div class="two-btns spacer-top">
+              <button class="secondary-btn small-btn" id="undoStrokeBtn">حذف آخرین خط</button>
+              <button class="secondary-btn small-btn" id="clearFrameDrawingBtn">پاک‌کردن ترسیم این فریم</button>
+            </div>
+          </div>
+        </aside>
+
+        <section class="stage-column" aria-label="پیش‌نمایش گیف">
+          <div class="stage-card">
+            <div class="stage-toolbar">
+              <div class="transport">
+                <button class="icon-btn" id="prevFrameBtn" title="فریم قبلی" aria-label="فریم قبلی"><svg class="flip-rtl"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+                <button class="icon-btn play-btn" id="playBtn" aria-label="پخش"><svg><use href="#i-play"/></svg></button>
+                <button class="icon-btn" id="nextFrameBtn" title="فریم بعدی" aria-label="فریم بعدی"><svg class="flip-rtl"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+                <span class="frame-counter" id="frameCounter">۱ / ۱</span>
+              </div>
+              <div class="stage-badges">
+                <span class="badge" id="canvasDims">—</span>
+                <button class="ghost-btn small-btn" id="stopBrushBtn" hidden>پایان نقاشی</button>
+              </div>
+            </div>
+
+            <div class="canvas-stage" id="canvasStage">
+              <div class="canvas-stack" id="canvasStack">
+                <canvas id="stage"></canvas>
+                <canvas id="overlay"></canvas>
+              </div>
+              <div class="crop-action-bar" id="cropActionBar" hidden>
+                <span>کادر را جابه‌جا یا تغییر اندازه دهید</span>
+                <button class="primary-btn small-btn" id="applyCropBtn">اعمال برش</button>
+                <button class="ghost-btn small-btn" id="cancelCropBtn">انصراف</button>
+              </div>
+            </div>
+
+            <input type="range" class="position-slider" id="positionSlider" min="0" max="0" value="0" aria-label="جایگاه فریم">
+
+            <div class="timeline-wrap">
+              <div class="timeline-header">
+                <div class="timeline-title"><strong>تایم‌لاین فریم‌ها</strong><span class="muted" id="selectedFramesCount">برای استخراج چندتایی، تیک فریم‌ها را بزنید</span></div>
+                <div class="timeline-actions">
+                  <button class="text-btn" id="selectAllFramesBtn">انتخاب همه</button>
+                  <button class="text-btn" id="clearFrameSelectionBtn">لغو تیک‌ها</button>
+                </div>
+              </div>
+              <div class="timeline" id="timeline" dir="ltr"></div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel export-panel" aria-label="خروجی و اشتراک">
+          <div class="section-head">
+            <h2><svg class="title-icon"><use href="#i-download"/></svg> خروجی و اشتراک</h2>
+          </div>
+
+          <div class="format-grid">
+            <button class="format-card active" data-format="gif"><strong>GIF</strong><span>سازگاری همه‌جانبه</span></button>
+            <button class="format-card" data-format="mp4"><strong>MP4</strong><span>واتساپ / استوری</span></button>
+            <button class="format-card" data-format="webm"><strong>WebM</strong><span>وب و مرورگر</span></button>
+            <button class="format-card" data-format="webp"><strong>WebP</strong><span>حجم بسیار کم</span></button>
+          </div>
+          <p class="format-hint" id="formatHint">GIF استاندارد (۲۵۶ رنگ، تکرار بی‌نهایت) در تلگرام، واتساپ و سایت‌ها پخش می‌شود.</p>
+
+          <label class="field-label">سطح کیفیت</label>
+          <div class="mini-seg full-seg" id="qualitySeg">
+            <button data-quality="compact">فشرده</button>
+            <button data-quality="balanced" class="active">متعادل</button>
+            <button data-quality="high">باکیفیت</button>
+          </div>
+
+          <div class="field-row between spacer-top">
+            <label class="field-label" for="exportWidth">عرض خروجی</label>
+            <select id="exportWidth" class="select-input width-select">
+              <option value="320">۳۲۰ پیکسل (سبک)</option>
+              <option value="480">۴۸۰ پیکسل</option>
+              <option value="640" selected>۶۴۰ پیکسل (استاندارد)</option>
+              <option value="800">۸۰۰ پیکسل</option>
+              <option value="orig">عرض فعلی تصویر</option>
+            </select>
+          </div>
+
+          <div class="ultra-box" id="ultraBox">
+            <label class="toggle-line">
+              <span><strong>حالت فوق‌سبک با حفظ ظاهر</strong><small>موتور Gifsicle — حجم بسیار کم، افت کیفیت ناچیز</small></span>
+              <input type="checkbox" id="ultraGif" checked>
+            </label>
+            <p class="micro-hint">به‌جای افت دیداری شدید، تفاوت‌های جزئی پیکسل‌ها، پالت تکراری و فریم‌های یکسان بهینه می‌شوند و متن‌ها تیز می‌مانند.</p>
+          </div>
+
+          <div class="compress-box target-box">
+            <div class="target-head">
+              <strong>حجم خروجی مورد نیاز شما</strong>
+              <span class="badge badge-accent">اعمال خودکار</span>
+            </div>
+            <p class="micro-hint">حجم دلخواه را انتخاب کنید؛ فشرده‌سازی به‌صورت خودکار نزدیک‌ترین حجم زیر این سقف را برای GIF یا ویدئو محاسبه می‌کند.</p>
+            <div class="preset-chips target-presets">
+              <button class="chip" data-target-mb="0.5">۵۰۰ KB</button>
+              <button class="chip" data-target-mb="1">۱ MB</button>
+              <button class="chip active" data-target-mb="2">۲ MB</button>
+              <button class="chip" data-target-mb="5">۵ MB</button>
+              <button class="chip" data-target-mb="8">۸ MB</button>
+              <button class="chip" data-target-mb="16">۱۶ MB</button>
+            </div>
+            <div class="field-row between spacer-top">
+              <span class="field-label">عدد دلخواه</span>
+              <div class="target-input-group">
+                <input type="number" id="targetSizeMB" min="0.05" max="500" step="0.1" value="2" aria-label="حجم مورد نظر">
+                <select id="targetSizeUnit" class="unit-select" aria-label="واحد حجم">
+                  <option value="MB">مگابایت (MB)</option>
+                  <option value="KB">کیلوبایت (KB)</option>
+                </select>
+              </div>
+            </div>
+            <details class="advanced-details">
+              <summary>تنظیمات پیشرفته خروجی GIF</summary>
+              <div class="details-body">
+                <div class="field-row between"><span class="field-label">تعداد رنگ پالت</span>
+                  <select id="colorsSelect" class="select-input width-select">
+                    <option value="256">۲۵۶ رنگ (بهترین)</option>
+                    <option value="192">۱۹۲ رنگ</option>
+                    <option value="128">۱۲۸ رنگ</option>
+                    <option value="64">۶۴ رنگ (حجم پایین)</option>
+                  </select>
+                </div>
+                <div class="field-row between"><span class="field-label">الگوی چندپاشی رنگ</span>
+                  <select id="ditherSelect" class="select-input width-select">
+                    <option value="sierra2_4a">نرم (Sierra)</option>
+                    <option value="bayer">حجم بهینه (Bayer)</option>
+                    <option value="none">بدون چندپاشی (سریع‌تر)</option>
+                  </select>
+                </div>
+                <label class="toggle-line"><span>تکرار بی‌نهایت (Loop)</span><input type="checkbox" id="loopToggle" checked></label>
+              </div>
+            </details>
+          </div>
+
+          <button class="primary-btn export-main-btn" id="exportBtn"><svg><use href="#i-spark"/></svg> ساخت و دریافت GIF</button>
+          <button class="secondary-btn full-btn" id="quickMp4Btn">خروجی سریع MP4 (ویژه پیام‌رسان)</button>
+
+          <div class="export-progress" id="exportProgress" hidden>
+            <div class="status-row"><span class="spinner"></span><span id="exportProgressText">در حال رندر فریم‌ها...</span></div>
+            <div class="progress-track"><div class="progress-fill" id="exportBar"></div></div>
+            <button class="text-btn" id="cancelExportBtn">انصراف از ساخت</button>
+          </div>
+
+          <div class="export-result" id="exportResult" hidden>
+            <div class="result-preview-wrap"><img id="resultPreview" alt="پیش‌نمایش خروجی" hidden><video id="resultVideo" muted loop playsinline hidden></video></div>
+            <div class="result-meta">
+              <strong id="resultStats">—</strong>
+              <span class="result-status" id="resultNotice">—</span>
+            </div>
+            <a class="primary-btn full-btn" id="downloadResultBtn" download="giflab.gif"><svg><use href="#i-download"/></svg> دانلود فایل</a>
+            <button class="secondary-btn full-btn spacer-top" id="shareResultBtn"><svg><use href="#i-share"/></svg> اشتراک نیتیو سیستم‌عامل</button>
+            <button class="secondary-btn full-btn spacer-top" id="copyResultBtn"><svg><use href="#i-copy"/></svg> کپی خروجی در کلیپ‌برد</button>
+            <p class="micro-hint">با منوی اشتراک نیتیو ویندوز، اندروید، iOS یا macOS کار می‌کند. اگر مرورگر محدود باشد، مسیر اشتراک بومی ویندوز و تب مستقل پیشنهاد می‌شود.</p>
+          </div>
+
+          <div class="divider"></div>
+          <div class="section-head"><h2>استخراج تصویر از فریم</h2></div>
+          <div class="field-row between">
+            <span class="field-label">فرمت تصویر</span>
+            <select id="stillFormat" class="select-input width-select">
+              <option value="image/png">PNG (بدون افت)</option>
+              <option value="image/jpeg">JPG (حجم کم)</option>
+              <option value="image/webp">WebP</option>
+            </select>
+          </div>
+          <div class="two-btns spacer-top">
+            <button class="secondary-btn small-btn" id="copyStillBtn"><svg><use href="#i-copy"/></svg> کپی در کلیپ‌برد</button>
+            <button class="secondary-btn small-btn" id="downloadStillBtn">دانلود فریم فعلی</button>
+          </div>
+          <div class="two-btns spacer-top">
+            <button class="secondary-btn small-btn" id="extractSelectedBtn">فریم‌های تیک‌خورده (ZIP)</button>
+            <button class="secondary-btn small-btn" id="extractAllBtn">همه فریم‌ها (ZIP)</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section class="history-section" id="historySection">
+      <div class="history-top">
+        <div>
+          <h2><svg class="title-icon"><use href="#i-film"/></svg> آخرین ساخته‌های شما</h2>
+          <p class="micro-hint">خروجی‌ها به‌صورت خودکار و خصوصی در مرورگر همین دستگاه ذخیره می‌شوند (حداکثر ۱۲ مورد اخیر). <span id="storageUsageLabel"></span></p>
+        </div>
+        <div class="history-top-actions">
+          <button class="ghost-btn small-btn" id="refreshHistoryBtn">به‌روزرسانی</button>
+          <button class="danger-btn small-btn" id="clearHistoryBtn">پاک‌سازی همه</button>
+        </div>
+      </div>
+      <div id="historyGrid" class="history-grid"></div>
+      <div id="historyEmpty" class="history-empty">هنوز خروجی ذخیره‌شده‌ای وجود ندارد. با ساخت اولین GIF یا ویدئو، خروجی و نسخه قابل ویرایش آن اینجا نگه‌داری می‌شود.</div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="historyPreviewModal" hidden>
+    <div class="modal-card preview-modal-card" role="dialog" aria-modal="true">
+      <div class="section-head">
+        <h2 id="historyPreviewTitle">پیش‌نمایش خروجی</h2>
+        <button class="icon-btn" id="closeHistoryPreviewBtn" aria-label="بستن"><svg><use href="#i-x"/></svg></button>
+      </div>
+      <div class="history-preview-body" id="historyPreviewBody"></div>
+      <div class="modal-actions history-preview-actions">
+        <button class="primary-btn" id="historyModalShareBtn"><svg><use href="#i-share"/></svg> اشتراک نیتیو سیستم‌عامل</button>
+        <a class="secondary-btn" id="historyModalDownloadBtn" download="giflab-output"><svg><use href="#i-download"/></svg> دانلود</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="shareFallbackModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="section-head">
+        <h2>اشتراک با منوی نیتیو سیستم‌عامل</h2>
+        <button class="icon-btn" id="closeShareFallbackBtn" aria-label="بستن"><svg><use href="#i-x"/></svg></button>
+      </div>
+      <p class="muted" id="shareFallbackReason">پنجره اشتراک نیتیو مرورگر به دلیل محدودیت محیط فعلی باز نشد.</p>
+      <p class="micro-hint">در Chrome یا Edge که مستقیماً در تب اصلی باز شده (یا روی آدرس localhost)، دکمه اشتراک پنجره بومی ویندوز، اندروید، iOS یا macOS را باز می‌کند. اگر از iframe پیش‌نمایش استفاده می‌کنید، برنامه را در تب جدید باز کنید و از بخش «آخرین ساخته‌های شما» اشتراک بزنید.</p>
+      <div class="share-fallback-options">
+        <button class="primary-btn" id="shareOpenTabBtn">باز کردن در تب جدید و اشتراک نیتیو</button>
+        <button class="secondary-btn" id="shareRevealFileBtn">دانلود و انتخاب فایل در پوشه سیستم</button>
+      </div>
+      <p class="micro-hint">در ویندوز پس از انتخاب فایل در پوشه، راست‌کلیک کنید و گزینه «اشتراک / Share» را بزنید تا منوی نیتیو ویندوز باز شود.</p>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="videoModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+      <div class="section-head">
+        <h2 id="videoModalTitle">تبدیل ویدئو به گیف قابل ویرایش</h2>
+        <button class="icon-btn" id="closeVideoModalBtn" aria-label="بستن"><svg><use href="#i-x"/></svg></button>
+      </div>
+      <p class="muted" id="videoModalInfo">برای حفظ سرعت و کیفیت، بازه کوتاه و نرخ فریم مناسب انتخاب کنید.</p>
+      <div class="video-opt-grid">
+        <label class="field-label">شروع از ثانیه
+          <input type="number" id="videoStart" class="num-input wide" min="0" step="0.5" value="0">
+        </label>
+        <label class="field-label">طول بازه (ثانیه)
+          <input type="number" id="videoDuration" class="num-input wide" min="0.5" max="20" step="0.5" value="5">
+        </label>
+        <label class="field-label">نرخ فریم
+          <select id="videoFps" class="select-input">
+            <option value="10">۱۰ فریم بر ثانیه (سبک)</option>
+            <option value="12" selected>۱۲ فریم بر ثانیه (پیشنهادی)</option>
+            <option value="15">۱۵ فریم بر ثانیه (روان)</option>
+            <option value="24">۲۴ فریم بر ثانیه (سینمایی)</option>
+          </select>
+        </label>
+        <label class="field-label">عرض فریم
+          <select id="videoWidth" class="select-input">
+            <option value="360">۳۶۰ پیکسل</option>
+            <option value="480" selected>۴۸۰ پیکسل</option>
+            <option value="640">۶۴۰ پیکسل</option>
+            <option value="0">عرض اصلی ویدئو</option>
+          </select>
+        </label>
+      </div>
+      <div class="micro-hint">هرچه بازه کوتاه‌تر و عرض کمتر باشد، ویرایش نرم‌تر و خروجی GIF بسیار سبک‌تر می‌شود.</div>
+      <div class="modal-actions">
+        <button class="primary-btn" id="startVideoExtractBtn">استخراج فریم‌ها و ورود به ادیتور</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
